@@ -2,9 +2,9 @@
 
 A full-stack application that uses AI to generate professional emails and send them to multiple recipients. Built with React, TypeScript, Tailwind CSS, and Supabase Edge Functions.
 
-<img width="1920" height="1080" alt="Screenshot (151)" src="https://github.com/user-attachments/assets/a1324f77-3173-48fa-816d-d239809780ec" />
-<img width="1920" height="1080" alt="Screenshot (152)" src="https://github.com/user-attachments/assets/5c5746a2-7f84-457d-bdf6-6a8c8ed87581" />
-<img width="1920" height="1080" alt="Screenshot (153)" src="https://github.com/user-attachments/assets/2ffde9c1-3a35-4f1d-affa-d6005cbede21" />
+<img width="1920" height="1080" alt="Screenshot (151)" src="https://github.com/user-attachments/assets/e5b25299-c68d-4e3b-be96-39dca062a5ad" />
+<img width="1920" height="1080" alt="Screenshot (152)" src="https://github.com/user-attachments/assets/2d0f33a1-8600-42f9-b3d9-b5c4b06a9811" />
+<img width="1920" height="1080" alt="Screenshot (153)" src="https://github.com/user-attachments/assets/e84e84ce-f171-44e1-9adc-c89862db4f93" />
 
 
 
