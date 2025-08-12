@@ -1,73 +1,150 @@
-# Welcome to your Lovable project
+# AI Email Sender
 
-## Project info
+A full-stack application that uses AI to generate professional emails and send them to multiple recipients. Built with React, TypeScript, Tailwind CSS, and Supabase Edge Functions.
 
-**URL**: https://lovable.dev/projects/0122f20b-8329-4aaf-a0f4-61684fdca9ec
+<img width="1920" height="1080" alt="Screenshot (151)" src="https://github.com/user-attachments/assets/a1324f77-3173-48fa-816d-d239809780ec" />
+<img width="1920" height="1080" alt="Screenshot (152)" src="https://github.com/user-attachments/assets/5c5746a2-7f84-457d-bdf6-6a8c8ed87581" />
+<img width="1920" height="1080" alt="Screenshot (153)" src="https://github.com/user-attachments/assets/2ffde9c1-3a35-4f1d-affa-d6005cbede21" />
 
-## How can I edit this code?
 
-There are several ways of editing your application.
 
-**Use Lovable**
+## Features
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/0122f20b-8329-4aaf-a0f4-61684fdca9ec) and start prompting.
+- 🤖 **AI-Powered Email Generation** - Uses Groq AI to generate professional emails from prompts
+- 📧 **Multi-Recipient Support** - Send emails to multiple recipients at once
+- ✏️ **Editable Email Preview** - Review and edit AI-generated emails before sending
+- 🎨 **Beautiful UI** - Modern, responsive interface with smooth animations
+- 🔒 **Secure** - API keys and sensitive data handled server-side
+- ⚡ **Fast** - Built with Vite for optimal development and build performance
 
-Changes made via Lovable will be committed automatically to this repo.
+## Getting Started
 
-**Use your preferred IDE**
+### Prerequisites
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+1. **Groq API Key** - Get your free API key from [Groq Console](https://console.groq.com/)
+2. **Email Service** (Optional) - For production email sending, you can use:
+   - Gmail with App Password
+   - SendGrid API
+   - Any SMTP service
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Setup Instructions
 
-Follow these steps:
+1. **Clone and Install**
+   ```bash
+   npm install
+   ```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+2. **Configure Environment Variables**
+   - Copy `.env.example` to `.env`
+   - Add your Groq API key:
+     ```
+     GROQ_API_KEY=your_groq_api_key_here
+     ```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+3. **For Production Email Sending** (Optional)
+   Add email configuration to `.env`:
+   ```
+   SMTP_USER=your_email@gmail.com
+   SMTP_PASS=your_app_password
+   FROM_EMAIL=your_email@gmail.com
+   FROM_NAME=Your Name
+   ```
 
-# Step 3: Install the necessary dependencies.
-npm i
+4. **Start Development Server**
+   ```bash
+   npm run dev
+   ```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+## How to Use
+
+1. **Add Recipients** - Enter email addresses of recipients
+2. **Write Prompt** - Describe the email you want to generate
+3. **Generate Email** - Click "Generate Email with AI" to create content
+4. **Edit & Review** - Modify the generated email as needed
+5. **Send** - Click "Send Emails" to deliver to all recipients
+
+## Example Prompts
+
+- "Write a professional follow-up email for a job interview"
+- "Create a marketing email for our new product launch"
+- "Draft a thank you email for a business meeting"
+- "Write an invitation email for a company event"
+- "Generate a cold outreach email for potential clients"
+
+## API Configuration
+
+### Groq AI Setup
+
+1. Visit [Groq Console](https://console.groq.com/)
+2. Sign up for a free account
+3. Navigate to API Keys section
+4. Create a new API key
+5. Add it to your `.env` file as `GROQ_API_KEY`
+
+### Email Service Setup (Production)
+
+**Option 1: Gmail with App Password**
+1. Enable 2FA on your Google account
+2. Generate an App Password
+3. Use the App Password as `SMTP_PASS`
+
+**Option 2: SendGrid**
+1. Sign up at SendGrid
+2. Create an API key
+3. Use the API key as `SMTP_PASS`
+
+## Architecture
+
+- **Frontend**: React + TypeScript + Tailwind CSS
+- **Backend**: Supabase Edge Functions
+- **AI**: Groq API with Llama models
+- **Email**: SMTP/SendGrid integration
+- **Build Tool**: Vite
+
+## Security Features
+
+- API keys stored server-side only
+- Input validation and sanitization
+- CORS protection
+- Email address validation
+- Rate limiting ready
+
+## Development
+
+```bash
+# Start development server
 npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
+
+# Run linting
+npm run lint
 ```
 
-**Edit a file directly in GitHub**
+## Deployment
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+This app is ready for deployment on:
+- Vercel
+- Netlify
+- Supabase (with Edge Functions)
+- Any static hosting with API proxy
 
-**Use GitHub Codespaces**
+## Contributing
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
 
-## What technologies are used for this project?
+## License
 
-This project is built with:
+MIT License - feel free to use this project for personal or commercial purposes.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+---
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/0122f20b-8329-4aaf-a0f4-61684fdca9ec) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+**Built with ❤️ using AI-powered development tools**
